@@ -1,121 +1,79 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Cancellation Policy — EcomEasy</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
-  <style>
-    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
-    body{font-family:'Noto Sans',sans-serif;background:#f8fafc;color:#1e293b;line-height:1.6;}
-    a{color:#ff6b00;}
-    header{background:#fff;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid #ff6b00;position:sticky;top:0;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,0.06);}
-    .logo{font-family:'Baloo 2',sans-serif;font-size:22px;color:#ff6b00;font-weight:800;}
-    .logo span{color:#1a1a2e;}
-    .logo small{display:block;font-size:10px;font-weight:600;color:#64748b;letter-spacing:0.5px;margin-top:-2px;}
-    .back-link{font-size:13px;font-weight:700;color:#ff6b00;text-decoration:none;}
-    .back-link:hover{text-decoration:underline;}
-    main{max-width:720px;margin:0 auto;padding:48px 20px 64px;}
-    .page-tag{display:inline-block;background:#0f3460;color:#fbbf24;font-size:12px;font-weight:700;padding:5px 16px;border-radius:20px;letter-spacing:1px;text-transform:uppercase;margin-bottom:12px;}
-    h1{font-family:'Baloo 2',sans-serif;font-size:28px;font-weight:800;color:#1a1a2e;margin-bottom:6px;}
-    .meta{font-size:13px;color:#64748b;margin-bottom:32px;}
-    .info-box{background:#fff8f0;border:2px solid #ffd9b3;border-radius:16px;padding:22px 24px;margin-bottom:24px;display:flex;align-items:flex-start;gap:14px;}
-    .info-box .ib-title{font-size:15px;font-weight:800;color:#cc5500;margin-bottom:4px;}
-    .info-box .ib-body{font-size:14px;color:#92400e;line-height:1.7;}
-    .card{background:#fff;border-radius:16px;padding:32px 28px;border:1.5px solid #e2e8f0;display:flex;flex-direction:column;gap:24px;}
-    .section-block h3{font-size:15px;font-weight:800;color:#1a1a2e;margin-bottom:8px;}
-    .section-block p{font-size:14px;color:#475569;line-height:1.75;}
-    .section-block ul{list-style:none;padding:0;display:flex;flex-direction:column;gap:8px;margin-top:8px;}
-    .section-block ul li{font-size:14px;color:#475569;display:flex;gap:10px;align-items:flex-start;}
-    .check{color:#16a34a;flex-shrink:0;}
-    .cross{color:#ef4444;flex-shrink:0;}
-    .highlight-box{background:#f0fdf4;border:1.5px solid #86efac;border-radius:12px;padding:16px 18px;}
-    .highlight-box p{font-size:14px;color:#166534;line-height:1.7;font-weight:600;}
-    footer{background:#1a1a2e;color:#94a3b8;text-align:center;padding:28px 20px;font-size:13px;}
-    .footer-links{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-bottom:12px;font-size:13px;}
-    .footer-links a{color:#94a3b8;text-decoration:none;}
-    .footer-links a:hover{color:#fbbf24;}
-    @media(max-width:600px){main{padding:32px 16px 56px;}.card{padding:20px 16px;}.info-box{flex-direction:column;gap:8px;}}
-  </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Cancellation Policy — ecomeasy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg:#f7f5ef; --surface:#ffffff; --ink:#16241d; --muted:#647167; --border:#e1ddd0;
+    --teal-950:#0a2620; --teal-900:#0d3b2e; --teal-700:#1d5c47; --teal-50:#f1f7f3;
+    --gold:#c9952d; --gold-dark:#a87a1f; --gold-light:#f3e2b3;
+    --radius:16px; --shadow:0 6px 24px rgba(13,59,46,.08);
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:'Noto Sans',sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; }
+  h1,h2 { font-family:'Space Grotesk',sans-serif; }
+  header { background:var(--surface); padding:14px 24px; border-bottom:1px solid var(--border); display:flex; align-items:center; justify-content:space-between; }
+  .logo { font-size:18px; font-weight:700; color:var(--teal-900); }
+  .logo span { color:var(--gold-dark); }
+  .back { font-size:13px; font-weight:700; color:var(--teal-700); text-decoration:none; }
+  .hero { background:var(--teal-950); color:#fff; padding:48px 24px; text-align:center; }
+  .eyebrow { display:inline-flex; align-items:center; gap:7px; font-size:11.5px; font-weight:700; letter-spacing:.07em; text-transform:uppercase; color:var(--gold-light); }
+  .eyebrow::before { content:''; width:16px; height:2px; background:var(--gold-light); }
+  .hero h1 { font-size:clamp(24px,4vw,34px); margin-top:12px; }
+  .hero p { color:#cfe3da; font-size:13px; margin-top:8px; }
+  section { padding:48px 24px; }
+  .container { max-width:760px; margin:0 auto; }
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:28px; box-shadow:var(--shadow); }
+  .card h2 { font-size:16.5px; color:var(--teal-900); margin:18px 0 8px; }
+  .card h2:first-child { margin-top:0; }
+  .card p, .card li { font-size:14px; color:var(--ink); margin-bottom:8px; }
+  .card ul { padding-left:20px; }
+  footer { background:var(--teal-950); color:#9fc2b3; text-align:center; padding:30px 20px; font-size:12.5px; }
+  footer a { color:var(--gold-light); text-decoration:none; }
+</style>
 </head>
 <body>
-
 <header>
-  <div class="logo">ECOMEASY<span>TOOL</span><small>ecomeasy.store</small></div>
-  <a href="/" class="back-link">← Wapas Jao</a>
+  <div class="logo">ECOMEASY<span>COURSE</span></div>
+  <a href="index.html" class="back">← Home par jaayein</a>
 </header>
 
-<main>
-  <span class="page-tag">Policy</span>
+<div class="hero">
+  <span class="eyebrow">Hamari Policy</span>
   <h1>Cancellation Policy</h1>
-  <p class="meta">Last updated: June 2026 &nbsp;·&nbsp; ecomeasy.store</p>
+  <p>Last updated: June 30, 2026</p>
+</div>
 
-  <div class="info-box">
-    <span style="font-size:32px;flex-shrink:0;">ℹ️</span>
-    <div>
-      <div class="ib-title">Digital Products ke baare mein jaanna zaroori hai</div>
-      <div class="ib-body">EcomEasy sirf <strong>digital products</strong> (PDF guides) bechta hai. Ye products purchase hote hi instantly deliver ho jaate hain — isliye cancellation policy physical goods se alag hoti hai.</div>
+<section>
+  <div class="container">
+    <div class="card">
+      <h2>Digital Product — One-Time Purchase</h2>
+      <p>ecomeasy ka course ek digital product hai jo one-time payment ke through becha jaata hai, aur payment confirm hote hi access turant Email aur WhatsApp par bhej diya jaata hai. Kyunki yeh subscription-based service nahi hai (koi recurring/monthly charges nahi lagte), traditional "cancellation" applicable nahi hota.</p>
+
+      <h2>Order Cancellation Before Access</h2>
+      <p>Agar payment successful ho chuki hai lekin course link abhi tak deliver nahi hua hai (technical delay ki wajah se), toh aap turant WhatsApp par contact karke order cancel karne ki request kar sakte hain, aur poora refund process kiya jaayega.</p>
+
+      <h2>Access Mil Jaane Ke Baad</h2>
+      <p>Ek baar course link deliver ho jaaye, order cancel nahi kiya ja sakta — lekin aap hamari <a href="refund.html" style="color:var(--teal-700);font-weight:700;">7-Day Refund Policy</a> ke under refund request kar sakte hain.</p>
+
+      <h2>Galat Payment / Duplicate Payment</h2>
+      <ul>
+        <li>Agar aapse galti se duplicate payment ho gaya hai, toh transaction proof ke saath humse WhatsApp par contact karein</li>
+        <li>Verify hone ke baad extra payment 5–7 business days mein refund kar diya jaayega</li>
+      </ul>
+
+      <h2>Contact</h2>
+      <p>Cancellation ya order se related kisi bhi query ke liye: <a href="https://wa.me/918595735564" style="color:var(--teal-700);font-weight:700;">+91 85957 35564</a> (Mon–Sat, 10AM–8PM IST)</p>
     </div>
   </div>
-
-  <div class="card">
-
-    <div class="section-block">
-      <h3>Order Cancel Kab Ho Sakta Hai ✅</h3>
-      <ul>
-        <li><span class="check">✓</span> Payment complete hua lekin product deliver nahi hua — is case mein hum ya toh turant deliver karenge ya full cancellation + refund denge</li>
-        <li><span class="check">✓</span> Duplicate order ho gayi (same product 2 baar charge hua) — extra charge turant cancel/refund kiya jaayega</li>
-        <li><span class="check">✓</span> Technical error ki wajah se wrong product deliver hua — cancellation aur re-delivery ya refund diya jaayega</li>
-      </ul>
-    </div>
-
-    <div class="section-block">
-      <h3>Order Cancel Nahi Ho Sakta ❌</h3>
-      <ul>
-        <li><span class="cross">✗</span> Product successfully deliver ho gaya — digital goods ek baar access hone ke baad cancel nahi hote</li>
-        <li><span class="cross">✗</span> "Mind change" ya "nahi chahiye ab" — ye valid cancellation reason nahi hai digital products ke liye</li>
-        <li><span class="cross">✗</span> Expected results nahi mile (orders, sales) — PDF guides educational hain, results guaranteed nahi hain</li>
-        <li><span class="cross">✗</span> Payment ke 24 ghante baad cancellation request — delivery ho chuki hogi by then</li>
-      </ul>
-    </div>
-
-    <div class="section-block">
-      <h3>Pre-Delivery Cancellation</h3>
-      <p>Agar aapne payment ki aur product abhi tak deliver nahi hua (within 2 hours of business hours), toh aap cancel kar sakte ho. Hum full refund 5–7 working days mein de denge.</p>
-    </div>
-
-    <div class="highlight-box">
-      <p>✅ Cancellation ke liye seedha WhatsApp karo: <a href="https://wa.me/918595735564" style="color:#16a34a;font-weight:700;">+91 85957 35564</a> ya email karo <a href="mailto:yashsethi733@gmail.com" style="color:#16a34a;font-weight:700;">yashsethi733@gmail.com</a> — Payment Transaction ID zaroor share karo.</p>
-    </div>
-
-    <div class="section-block">
-      <h3>Cancellation Process</h3>
-      <p>
-        📞 WhatsApp: <a href="https://wa.me/918595735564">+91 85957 35564</a><br>
-        📧 Email: <a href="mailto:yashsethi733@gmail.com">yashsethi733@gmail.com</a><br>
-        Subject: <strong>"Cancellation Request – [Payment Transaction ID]"</strong><br><br>
-        🕐 Response time: 2 working days · Mon–Sat, 10 AM – 8 PM IST
-      </p>
-    </div>
-
-  </div>
-</main>
+</section>
 
 <footer>
-  <div class="footer-links">
-    <a href="/terms">Terms &amp; Conditions</a>
-    <span style="color:#334155;">|</span>
-    <a href="/refund">Refund Policy</a>
-    <span style="color:#334155;">|</span>
-    <a href="/cancellation">Cancellation Policy</a>
-    <span style="color:#334155;">|</span>
-    <a href="/privacy">Privacy Policy</a>
-    <span style="color:#334155;">|</span>
-    <a href="/about">About Us</a>
-  </div>
-  <p>© 2026 EcomEasy · <a href="https://ecomeasy.store" style="color:#fbbf24;">ecomeasy.store</a> · JITENDER KUMAR, New Delhi</p>
+  <p>© 2026 ecomeasy. All rights reserved.</p>
 </footer>
-
 </body>
 </html>
